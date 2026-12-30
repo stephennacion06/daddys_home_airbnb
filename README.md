@@ -21,10 +21,10 @@ Near the bottom of `index.html`, look for "Edit content here":
 
 To change a photo, replace the file in `img/` and keep the same name.
 
-Never put door codes, passwords or guest details in this repository.
+This repository is public. Never put door codes, passwords or guest details in it.
 
 ## Publishing
 
 Live address: https://daddyshome-moa.netlify.app
 
-The site is published by the Netlify project `daddyshome-moa`. Once this repository is linked there (Project configuration > Continuous deployment > Link repository), each change saved to `main` updates the live site. `netlify.toml` holds the settings.
+The site is published by the Netlify project `daddyshome-moa`. This repository is linked to it, so each change saved to `main` updates the live site. Every update uses some of the monthly Netlify credits, so save several small changes together. `netlify.toml` holds the settings.
