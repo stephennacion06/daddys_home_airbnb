@@ -19,6 +19,8 @@ Near the bottom of `index.html`, look for "Edit content here":
 - `PLACES`: nearby places
 - `EXTRA` and `INCLUDED`: extra guest fee per night, and how many guests are included before it applies (also update the fee under "Good to know")
 
+To change the price shown at the top, search for `class="cost"` and update both the amount and the dates it applies to.
+
 To change a photo, replace the file in `img/` and keep the same name.
 
 This repository is public. Never put door codes, passwords or guest details in it.
