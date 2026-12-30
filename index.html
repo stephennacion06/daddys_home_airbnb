@@ -45,7 +45,7 @@ header .btn{white-space:nowrap;min-height:44px;padding:6px 18px}
 <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 20 5l16 11" stroke="#b81f2e" stroke-width="5.6"/><g transform="rotate(5 20 26)"><path d="M11.5 20.6q2.6-2 5.2 0M23.3 20.6q2.6-2 5.2 0" stroke="currentColor" stroke-width="2.4"/><path d="M10.5 29.6q5.5-.4 9.5-3.4 4 3 9.5 3.4" stroke="#5f9fb5" stroke-width="4.6"/><path d="M17.4 35.6h5.2" stroke="#d9c63f" stroke-width="4.4"/></g></svg>Daddy's Home</a>
 <nav aria-label="Main"><a href="#home">The home</a><a href="#shore">Pool and gym</a><a href="#amenities">Amenities</a><a href="#reviews">Reviews</a><a href="#area">The area</a><a href="#rules">Good to know</a></nav>
 <a class="btn" href="#book">Check dates</a>
-<details class="menu"><summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary><div><a href="#home">The home</a><a href="#shore">Pool and gym</a><a href="#amenities">Amenities</a><a href="#reviews">Reviews</a><a href="#area">The area</a><a href="#rules">Good to know</a><a href="#contact">Contact Anna</a></div></details>
+<details class="menu"><summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary><div><a href="#home">The home</a><a href="#shore">Pool and gym</a><a href="#amenities">Amenities</a><a href="#reviews">Reviews</a><a href="#area">The area</a><a href="#rules">Good to know</a><a href="#contact">Book with Anna</a></div></details>
 </div></header>
 
 <style>
@@ -62,6 +62,7 @@ header .btn{white-space:nowrap;min-height:44px;padding:6px 18px}
 #book label{font-weight:700;font-size:15px;display:grid;gap:4px}
 #book input,#book select{font:inherit;font-size:16px;font-weight:400;height:48px;padding:0 12px;border:1.5px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
 #book .w{grid-column:1/-1}#book .btn{width:100%}#msg{font-size:15px;color:var(--soft)}
+#book .or{font-weight:700;font-size:15px;border-top:1px solid var(--line);padding-top:12px}.direct{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px}.direct a{display:flex;align-items:center;justify-content:center;min-height:48px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);font-weight:700;font-size:16px;text-decoration:none}.direct a:hover{background:var(--yel);color:#14213a;border-color:#14213a}.sent{font-size:15px;font-weight:600}
 @media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);gap:18px}.pics{order:-1;padding:0 0 0 0;display:grid;grid-template-columns:3fr 2fr;gap:8px}.pics .a,.pics .b{position:static;width:100%;height:220px;aspect-ratio:auto;border:0}.strokes{inset:0 0 auto;width:100%;height:225px}}
 </style>
 <section class="band hero" id="top">
@@ -77,6 +78,9 @@ header .btn{white-space:nowrap;min-height:44px;padding:6px 18px}
 <label class="w" for="guests">Guests<select id="guests"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option></select></label>
 <p class="w" id="msg" aria-live="polite">Pick your dates, then see the full price on Airbnb.</p>
 <a class="btn w" id="go" target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1763222504411785583">See price on Airbnb</a>
+<p class="w or" id="orlab">Or book directly with Anna</p>
+<div class="w direct" role="group" aria-labelledby="orlab"><a class="viaM" target="_blank" rel="noopener" href="https://m.me/61592934190902">Messenger</a><a class="viaS" href="sms:+639475206901">Text</a><a href="tel:+639475206901">Call</a></div>
+<p class="w sent" role="status" hidden></p>
 </form>
 </div>
 <div class="pics"><img class="a" src="img/living.jpg" alt="Living room with a cream sofa, navy curtains, TV and a round glass dining table"><img class="b" src="img/bedroom.jpg" alt="Bedroom with double bed, brush-stroke patterned sheets and wardrobe"></div>
@@ -105,7 +109,7 @@ figcaption{font-weight:600;font-size:16px;margin-top:9px}
 <li><b>Walk to the mall</b><span>850 m to SM Mall of Asia</span></li>
 <li><b>PIN check-in</b><span>Any hour from 3 PM</span></li>
 <li><b>Pool and outdoor gym</b><span>Pool from ₱150 per person</span></li>
-<li><b>Free cancellation</b><span>Until 5 days before check-in</span></li>
+<li><b>Free cancellation</b><span>On Airbnb, until 5 days before</span></li>
 </ul></section>
 
 <style>
@@ -117,7 +121,7 @@ figcaption{font-weight:600;font-size:16px;margin-top:9px}
 <section class="band lock" id="checkin"><div class="in">
 <img src="img/lock.jpg" alt="Black smart lock with a handle on the wooden front door">
 <div><h2>Late flight? Let yourself in</h2><p>The front door has a smart lock, so there is no key to pick up and nobody to wait for.</p>
-<ol><li><span><strong>Book your dates</strong> on Airbnb.</span></li><li><span><strong>Get your PIN</strong> from Anna.</span></li><li><span><strong>Key it in and walk in,</strong> at any hour from 3 PM on your arrival day, even after midnight.</span></li></ol><a href="#contact">Ask Anna about check-in</a></div>
+<ol><li><span><strong>Book your dates</strong> on Airbnb or directly with Anna.</span></li><li><span><strong>Get your PIN</strong> from Anna.</span></li><li><span><strong>Key it in and walk in,</strong> at any hour from 3 PM on your arrival day, even after midnight.</span></li></ol><a href="#contact">Ask Anna about check-in</a></div>
 </div></section>
 
 <section class="band" id="home"><div class="in">
@@ -198,7 +202,7 @@ figcaption{font-weight:600;font-size:16px;margin-top:9px}
 .fun{font-size:clamp(30px,3.6vw,42px);line-height:1.1;margin-bottom:8px}
 .near{margin-top:26px}.near figcaption{color:var(--soft);margin-top:10px}.near figcaption b{color:var(--ink)}.near figcaption a{display:table;font-weight:700;padding:8px 0;text-underline-offset:4px;color:light-dark(#b81f2e,#ff9aa2)}
 .near figure:last-child img{object-position:50% 50%!important}
-.near figure:not(.xl) button{flex:none}
+.near figure:not(.xl) button{flex:none}.near .wide{grid-column:1/-1;margin-bottom:8px}.near .wide button{height:clamp(270px,46vw,600px)}.near .wide img{object-position:50% 70%}.near .wide figcaption{max-width:76ch}
 @media(max-width:760px){.near .xl{grid-column:span 2}}
 </style>
 <section class="band" id="area"><div class="in">
@@ -210,6 +214,7 @@ figcaption{font-weight:600;font-size:16px;margin-top:9px}
 <h3 class="fun" id="fun">Fun things to do nearby</h3>
 <p>Most of these are an easy walk from the condo.</p>
 <div class="tiles near">
+<figure class="wide"><img src="img/fireworks.jpg" loading="lazy" alt="Colorful fireworks over Manila Bay beside the lit MOA Ferris wheel"><figcaption><b>Fireworks over Manila Bay</b>Mall of Asia lights up the bay on selected Saturdays, over the Christmas season and at the yearly pyromusical competition. This photo was taken by the bay. Ask Anna about the next show and the best place to watch.</figcaption></figure>
 <figure class="xl"><img src="img/sunset.jpg" loading="lazy" alt="Orange sunset over Manila Bay with the lit Ferris wheel and seaside restaurants"><figcaption><b>Bay sunset and Ferris wheel</b>Sea breeze, rides, street food and the MOA Eye at SM By the Bay. Opens around 4 PM.<a target="_blank" rel="noopener" aria-label="Directions to SM By the Bay" href="https://www.google.com/maps/dir/?api=1&amp;origin=Shore%203%20Residences%2C%20Pasay&amp;destination=MOA%20Eye%20Pasay">Directions</a></figcaption></figure>
 <figure><img src="img/galleon.jpg" loading="lazy" alt="Full-size wooden galleon under blue lights inside Museo del Galeón"><figcaption><b>Museo del Galeón</b>A life-size galleon you can explore. 15 minutes on foot. Wednesday to Sunday, 10 AM to 7 PM.<a target="_blank" rel="noopener" aria-label="Directions to Museo del Galeón" href="https://www.google.com/maps/dir/?api=1&amp;origin=Shore%203%20Residences%2C%20Pasay&amp;destination=Museo%20del%20Galeon%20Pasay">Directions</a></figcaption></figure>
 <figure><img src="img/moa.jpg" loading="lazy" alt="SM Mall of Asia from Seaside Boulevard, with palm trees outside"><figcaption><b>Mall and ice skating</b>Shops, cinemas and an ice rink on Level 3. 11 minutes on foot. Usually 10 AM to 10 PM.<a target="_blank" rel="noopener" aria-label="Directions to SM Mall of Asia" href="https://www.google.com/maps/dir/?api=1&amp;origin=Shore%203%20Residences%2C%20Pasay&amp;destination=SM%20Mall%20of%20Asia">Directions</a></figcaption></figure>
@@ -217,7 +222,7 @@ figcaption{font-weight:600;font-size:16px;margin-top:9px}
 <figure><img src="img/ikea.jpg" loading="lazy" alt="The tall blue IKEA building in Pasay"><figcaption><b>IKEA Pasay City</b>Wander the showrooms and stay for meatballs. 17 minutes on foot.<a target="_blank" rel="noopener" aria-label="Directions to IKEA Pasay City" href="https://www.google.com/maps/dir/?api=1&amp;origin=Shore%203%20Residences%2C%20Pasay&amp;destination=IKEA%20Pasay%20City">Directions</a></figcaption></figure>
 <figure><img src="img/market.jpg" loading="lazy" alt="Food stalls and string lights near the condo at night"><figcaption><b>Night food stalls</b>Tents, string lights and an easy dinner close to the condo.</figcaption></figure>
 </div>
-<p class="credit">Opening hours can change, especially on holidays, so check before you go. Photos from Wikimedia Commons, cropped: <a href="https://commons.wikimedia.org/wiki/File:MOA%E3%81%AE%E8%A6%B3%E8%A6%A7%E8%BB%8A.jpg" target="_blank" rel="noopener">sunset</a> by 梅津拓哉, <a href="https://commons.wikimedia.org/wiki/File:Esp%C3%ADritu_Santo_replica.jpg" target="_blank" rel="noopener">galleon</a> by OrfevreUma, <a href="https://commons.wikimedia.org/wiki/File:SM_Mall_of_Asia%2C_Pasay%2C_Sep_2025_%281%29.jpg" target="_blank" rel="noopener">mall</a> by Ralff Nestor Nacor, <a href="https://commons.wikimedia.org/wiki/File:MOA_Arena%2C_Pasay%2C_Sep_2025.jpg" target="_blank" rel="noopener">Arena</a> by Ralff Nestor Nacor, <a href="https://commons.wikimedia.org/wiki/File:IKEA_SM_Mall_of_Asia_Exterior.jpg" target="_blank" rel="noopener">IKEA</a> by TheNuggeteer. All <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+<p class="credit">Opening hours can change, especially on holidays, so check before you go. Photos from Wikimedia Commons, cropped: <a href="https://commons.wikimedia.org/wiki/File:Fireworks_at_Manila_Bay.jpg" target="_blank" rel="noopener">fireworks</a> by Bobbet21, <a href="https://commons.wikimedia.org/wiki/File:MOA%E3%81%AE%E8%A6%B3%E8%A6%A7%E8%BB%8A.jpg" target="_blank" rel="noopener">sunset</a> by 梅津拓哉, <a href="https://commons.wikimedia.org/wiki/File:Esp%C3%ADritu_Santo_replica.jpg" target="_blank" rel="noopener">galleon</a> by OrfevreUma, <a href="https://commons.wikimedia.org/wiki/File:SM_Mall_of_Asia%2C_Pasay%2C_Sep_2025_%281%29.jpg" target="_blank" rel="noopener">mall</a> by Ralff Nestor Nacor, <a href="https://commons.wikimedia.org/wiki/File:MOA_Arena%2C_Pasay%2C_Sep_2025.jpg" target="_blank" rel="noopener">Arena</a> by Ralff Nestor Nacor, <a href="https://commons.wikimedia.org/wiki/File:IKEA_SM_Mall_of_Asia_Exterior.jpg" target="_blank" rel="noopener">IKEA</a> by TheNuggeteer. All <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
 <p class="credit">Distances follow real routes and are rounded. Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.</p>
 </div></section>
 
@@ -231,7 +236,7 @@ figcaption{font-weight:600;font-size:16px;margin-top:9px}
 <div><div class="t">12 noon</div><h3>Checkout</h3><p>Please be out before 12:00 PM.</p></div>
 <div><div class="t">500 pesos</div><h3>Per extra guest, per night</h3><p>For the third and fourth guest. Airbnb adds it to the total for you. Four people is the maximum.</p></div>
 <div><h3>House rules</h3><p>Small celebrations are welcome, but only guests on the booking may enter the unit. No day visitors. No smoking, no pets and no commercial photography.</p></div>
-<div><h3>Cancellation</h3><p>Full refund if you cancel at least 5 days before check-in, under the current Airbnb policy. Airbnb shows the exact deadline for your dates.</p></div>
+<div><h3>Cancellation on Airbnb</h3><p>Full refund if you cancel at least 5 days before check-in, under the current Airbnb policy. Airbnb shows the exact deadline. For direct bookings, ask Anna.</p></div>
 <div><h3>Pool fee</h3><p>₱150 per person Monday to Friday, ₱300 per person Saturday and Sunday. Not included in the Airbnb price.</p></div>
 <div><h3>Parking</h3><p>The unit has no parking slot of its own. Ask Anna about paid parking in the building before you drive.</p></div>
 <div><h3>Safety and cameras</h3><p>Smoke alarm, fire extinguisher and first aid kit in the unit. No carbon monoxide alarm is listed. Security cameras are outside the unit only. Expect some city noise.</p></div>
@@ -240,18 +245,24 @@ figcaption{font-weight:600;font-size:16px;margin-top:9px}
 
 <style>
 .host{background:var(--red);color:#fff}.host .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,5vw,72px);align-items:center}.host p{margin-top:12px;font-size:19px}
-.ways{display:grid;gap:12px}.ways a,.ways button{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:58px;padding:10px 20px;border-radius:12px;background:#fff;color:#14213a;font:700 17px Figtree,sans-serif;text-decoration:none;border:0;text-align:left;cursor:pointer}
-.ways a:hover,.ways button:hover{background:var(--yel)}.ways span{font-weight:400;color:#4a566b;text-align:right}.host :focus-visible{outline-color:#fff}
+.how{margin:20px 0 0;padding-left:1.3em;font-size:19px;display:grid;gap:10px}.host .fine{font-size:16px;margin-top:20px}.draft{background:#97141f;border-radius:12px;padding:16px 20px}.ways p,.host .draft p{font-size:17px;margin:4px 0 0;overflow-wrap:anywhere}.ways .draft a,.ways .else a{display:inline;padding:0;background:none;color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:4px}.ways .draft a{display:inline-block;min-height:0;padding:8px 0 0}
+.ways .draft a:hover,.ways .else a:hover{color:var(--yel);background:none}
+.ways{display:grid;gap:12px}.ways>a,.ways button{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:58px;padding:10px 20px;border-radius:12px;background:#fff;color:#14213a;font:700 17px Figtree,sans-serif;text-decoration:none;border:0;text-align:left;cursor:pointer}
+.ways>a:hover,.ways button:hover{background:var(--yel)}.ways span{font-weight:400;color:#4a566b;text-align:right}.host :focus-visible{outline-color:#fff}
 @media(max-width:760px){.host .in{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--navy);color:#dbe5ee;padding:34px max(5vw,18px) 84px}footer .in{display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:space-between}footer a{text-underline-offset:4px}
 </style>
-<section class="band host" id="contact"><div class="in"><div><h2>Questions? Ask Anna</h2><p>Anna is your host. Call, text or message her about dates, parking or your check-in. Bookings and payments go through Airbnb.</p></div>
+<section class="band host" id="contact"><div class="in"><div><h2>Book directly with Anna</h2>
+<ol class="how"><li><b>Send your dates</b> on Messenger, by text or by phone.</li><li><b>Anna checks and replies</b> with the price and how to pay.</li><li><b>She reserves your dates</b> on the Airbnb calendar, so nobody else can take them.</li></ol>
+<p class="fine">Your dates are held only after Anna confirms. Airbnb’s refunds and guest protection cover only stays booked on Airbnb, so agree on payment and cancellation with Anna first.</p></div>
 <div class="ways">
+<div class="draft"><b>Your message to Anna</b><p id="draft"></p><a href="#book">Change dates or guests</a></div>
+<a class="viaM" target="_blank" rel="noopener" href="https://m.me/61592934190902">Messenger <span>Copies your message, then opens the chat</span></a>
+<a class="viaS" href="sms:+639475206901">Text <span>0947 520 6901</span></a>
 <a href="tel:+639475206901">Call <span>0947 520 6901</span></a>
-<a href="sms:+639475206901">Text <span>0947 520 6901</span></a>
-<button type="button" id="copy">Copy the number <span id="copied" aria-live="polite">+63 947 520 6901</span></button>
-<a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61592934190902">Facebook <span>Daddy's Home Staycation</span></a>
-<a target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1763222504411785583">Book on Airbnb <span>Prices and free dates</span></a>
+<button type="button" id="copy">Copy the message <span id="copied" aria-live="polite">To paste anywhere</span></button>
+<p class="sent" role="status" hidden></p>
+<p class="else">Prefer Airbnb? <a target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1763222504411785583">Book there instead</a>. You can also visit our <a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61592934190902">Facebook page</a>.</p>
 </div></div></section>
 <footer><div class="in"><b>Daddy's Home</b><span>Shore 3, Tower 3, Mall of Asia area, Pasay City, Metro Manila</span><a href="#top">Back to top</a></div></footer>
 
@@ -291,6 +302,7 @@ const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${Str
 const day=v=>{const[a,b,c]=v.split('-').map(Number);return new Date(a,b-1,c)};
 const plus=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
 $('cin').min=iso(new Date());$('cout').min=iso(plus(new Date(),1));
+let note='';
 function upd(){
  const a=$('cin').value,b=$('cout').value,g=+$('guests').value,n=a&&b?Math.round((day(b)-day(a))/864e5):0;
  if(a)$('cout').min=iso(plus(day(a),1));
@@ -298,6 +310,11 @@ function upd(){
  $('go').href=`https://www.airbnb.com/rooms/${ID}?adults=${g}`+(ok?`&check_in=${a}&check_out=${b}`:'');
  const fee=ex?`Includes ₱${EXTRA} a night for ${ex>1?'each of ':''}${ex} extra guest${ex>1?'s':''}`:'';
  $('msg').textContent=a&&b&&!ok?'Choose a check-in from today on, and a checkout after it.':ok?`${n} night${n>1?'s':''}, ${g} guest${g>1?'s':''}. `+(ex?`Airbnb’s total already includes the ₱${EXTRA} a night for each extra guest. `:'')+'Airbnb shows if these dates are free.':fee?fee+', added by Airbnb. Pick dates to see the full price.':'Pick your dates, then see the full price on Airbnb.';
+ const nice=v=>day(v).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'});
+ note=`Hi Anna! I would like to book Daddy's Home for ${g} guest${g>1?'s':''}`+(ok?`, check-in ${nice(a)}, checkout ${nice(b)} (${n} night${n>1?'s':''}). Are these dates free, and how much is the total?`:'. Which dates are free, and how much is it?');
+ $('draft').textContent=note;
+ document.querySelectorAll('.viaS').forEach(x=>x.href='sms:+639475206901?&body='+encodeURIComponent(note));
+ document.querySelectorAll('.viaM').forEach(x=>x.href='https://m.me/61592934190902?text='+encodeURIComponent(note));
 }
 $('cin').addEventListener('input',()=>{const a=$('cin').value;if(a>=$('cin').min&&$('cout').value<=a)$('cout').value=iso(plus(day(a),1))});
 for(const i of['cin','cout','guests'])$(i).addEventListener('input',upd);
@@ -317,7 +334,9 @@ let x0=0;$('bigimg').addEventListener('touchstart',e=>x0=e.changedTouches[0].cli
 // Menu and phone number
 const menu=document.querySelector('.menu');menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false});
 document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.open=false});
-$('copy').onclick=()=>navigator.clipboard.writeText('+639475206901').then(()=>{$('copied').textContent='Copied';setTimeout(()=>$('copied').textContent='+63 947 520 6901',2000)}).catch(()=>{});
+const copyNote=()=>navigator.clipboard?navigator.clipboard.writeText(note):Promise.reject();
+$('copy').onclick=()=>copyNote().then(()=>{$('copied').textContent='Copied';setTimeout(()=>$('copied').textContent='To paste anywhere',2500)}).catch(()=>{$('copied').textContent='Select the text above to copy it'});
+document.querySelectorAll('.viaM').forEach(x=>x.addEventListener('click',()=>{const s=x.closest('form,.ways').querySelector('.sent');copyNote().then(()=>{s.textContent='Message copied. If the chat box is empty, paste it there and send.';s.hidden=false}).catch(()=>{})}));
 }
 </script>
 </body></html>
