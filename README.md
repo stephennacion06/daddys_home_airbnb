@@ -23,8 +23,8 @@ To change a photo, replace the file in `img/` and keep the same name.
 
 Never put door codes, passwords or guest details in this repository.
 
-## Publish with Netlify
+## Publishing
 
-1. In Netlify, add a new project and import this repository.
-2. Leave the build command empty and set the publish directory to `.`
-3. Each change saved to `main` then updates the live site.
+Live address: https://daddyshome-moa.netlify.app
+
+The site is published by the Netlify project `daddyshome-moa`. Once this repository is linked there (Project configuration > Continuous deployment > Link repository), each change saved to `main` updates the live site. `netlify.toml` holds the settings.

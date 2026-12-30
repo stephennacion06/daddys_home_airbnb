@@ -1,0 +1,4 @@
+# Plain HTML site: nothing to build, publish the repository as it is
+[build]
+  command = ""
+  publish = "."
